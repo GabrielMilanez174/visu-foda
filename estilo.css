@@ -1,0 +1,37 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+#cabecalho {
+	width: 100%;
+	height: 100px;
+	background-color: 	#DC143C;
+	display: flex;
+}
+
+#homelogo {
+	height: 100px;
+	width: 100px;
+	left: 0;
+	margin-left: 2%;
+	margin-top: 0 
+}
+
+#nevbar {
+	text-align: center;
+	margin: auto;
+}
+
+.navegacao {
+		font-size: 36px;
+	text-decoration: none;
+	margin: 25px;
+	color: #000000;
+	transition: all 0.5s;
+}
+
+.navegacao:hover {
+	background-color: #dcdcdc;
+	text-decoration: line-through ;
+}
